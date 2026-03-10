@@ -1,0 +1,1 @@
+# diagnostico_de_sistema
